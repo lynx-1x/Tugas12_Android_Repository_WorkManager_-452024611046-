@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Tugas12 Repository WorkManager</string>
+    <string name="mars_photo">Foto permukaan Mars</string>
+    <string name="sync_with_workmanager">Sync Sekarang (WorkManager)</string>
+    <string name="status_loading">Memuat data dari jaringan…</string>
+    <string name="status_error">Gagal memuat data. Menampilkan cache lokal.</string>
+    <string name="status_done">Data tersinkronisasi.</string>
+</resources>
